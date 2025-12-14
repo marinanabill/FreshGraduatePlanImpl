@@ -1,0 +1,18 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+    <soap:Header>
+        <Auth>
+            <Token>9ASD766ASDAS889</Token>
+            <Channel>MobileBanking</Channel>
+        </Auth>
+    </soap:Header>
+
+    <soap:Body>
+        <TransferFunds>
+            <fromAccount>120034558800</fromAccount>
+            <toAccount>100288339922</toAccount>
+            <amount>2000</amount>
+            <currency>EGP</currency>
+            <reference>MBANK-32939333</reference>
+        </TransferFunds>
+    </soap:Body>
+</soap:Envelope>

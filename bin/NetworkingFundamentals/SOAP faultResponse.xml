@@ -1,0 +1,11 @@
+<soap:Envelope>
+    <soap:Body>
+        <soap:Fault>
+            <faultcode>soap:Client</faultcode>
+            <faultstring>Invalid destination account</faultstring>
+            <detail>
+                <errorCode>ACC404</errorCode>
+            </detail>
+        </soap:Fault>
+    </soap:Body>
+</soap:Envelope>

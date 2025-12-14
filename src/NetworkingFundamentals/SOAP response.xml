@@ -1,0 +1,10 @@
+<soap:Envelope>
+    <soap:Body>
+        <TransferFundsResponse>
+            <status>SUCCESS</status>
+            <transactionId>TRX-9928811</transactionId>
+            <timestamp>2025-12-05T13:11:32</timestamp>
+            <message>Transfer completed successfully</message>
+        </TransferFundsResponse>
+    </soap:Body>
+</soap:Envelope>
